@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Senja Cup — Sunset Street Soccer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+  <header id="scoreboard">
+    <div class="team home"><span class="dot home-dot"></span><span id="homeName">SENJA UTD</span></div>
+    <div id="score">0 – 0</div>
+    <div class="team away"><span id="awayName">TELUK ROV</span><span class="dot away-dot"></span></div>
+    <div id="clock">02:00</div>
+  </header>
+  <div id="staminaWrap"><div id="staminaBar"></div><span id="staminaLabel">SPRINT</span></div>
+  <div id="pitchWrap">
+    <canvas id="game" width="1000" height="640"></canvas>
+    <div id="banner" class="hidden"></div>
+    <div id="titleScreen">
+      <img id="titleArt" src="assets/stadium-dusk.jpg" alt="A small stadium at dusk">
+      <div class="titleInner">
+        <h1>SENJA CUP</h1>
+        <p class="tagline">Sunset street soccer — five a side, two minutes, one cup.</p>
+        <p class="versus"><b class="home-text">Senja United</b> vs <b class="away-text">Teluk Rovers</b></p>
+        <button id="kickoffBtn" type="button">KICK OFF</button>
+        <p class="controls">Move <b>WASD / arrows</b> &middot; Sprint <b>Shift</b> &middot; Pass <b>X</b> &middot; Shoot <b>Space</b><br>Touch: left stick to run, PASS / SHOOT buttons to play.</p>
+      </div>
+    </div>
+    <div id="endScreen" class="hidden">
+      <img id="trophyArt" src="assets/golden-trophy.jpg" alt="The Senja Cup trophy">
+      <h2 id="endTitle">FULL TIME</h2>
+      <p id="endScore">Senja United 0 – 0 Teluk Rovers</p>
+      <p id="endNote"></p>
+      <button id="againBtn" type="button">PLAY AGAIN</button>
+    </div>
+  </div>
+  <div id="touchControls">
+    <div id="stick"><div id="stickKnob"></div></div>
+    <div id="actionBtns">
+      <button id="passBtn" type="button">PASS</button>
+      <button id="shootBtn" type="button">SHOOT</button>
+    </div>
+  </div>
+  <p id="hint">You control the ringed player. Nearest Senja player to the ball takes over automatically.</p>
+  <p id="test-result" class="hidden"></p>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
